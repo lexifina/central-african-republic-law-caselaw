@@ -1,4 +1,4 @@
-# République centrafricaine : décisions de justice (privé)
+# République centrafricaine : décisions de justice
 
 Décisions de justice relatives à la République centrafricaine, une par fichier : `<juridiction>/<année>/<date>-<numéro>.md`.
 Un commit par décision, daté à midi (Africa/Bangui) du jour de la décision ; trailers `Decided`, `Court`, `Source`,
